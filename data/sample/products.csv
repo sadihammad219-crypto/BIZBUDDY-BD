@@ -1,0 +1,25 @@
+product_id,product_name,category,unit
+P001,Miniket Rice,Staples,kg
+P002,Nazirshail Rice,Staples,kg
+P003,Masoor Dal,Groceries,kg
+P004,Moong Dal,Groceries,kg
+P005,Soybean Oil,Cooking Essentials,litre
+P006,Sugar,Cooking Essentials,kg
+P007,Salt,Cooking Essentials,kg
+P008,Atta,Staples,kg
+P009,Tea 200g,Beverages,pack
+P010,Milk Powder 500g,Dairy,pack
+P011,Eggs,Dairy,pcs
+P012,Potato,Vegetables,kg
+P013,Onion,Vegetables,kg
+P014,Garlic,Vegetables,kg
+P015,Bath Soap,Personal Care,bar
+P016,Detergent Powder 500g,Household,pack
+P017,Shampoo Sachet,Personal Care,sachet
+P018,Toothpaste 100g,Personal Care,tube
+P019,Biscuits,Snacks,pack
+P020,Instant Noodles,Snacks,pack
+P021,Bottled Water,Beverages,bottle
+P022,Soft Drink,Beverages,bottle
+P023,Tissue Box,Household,box
+P024,Spice Mix,Cooking Essentials,pack
