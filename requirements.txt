@@ -3,3 +3,4 @@ plotly
 joblib
 scikit-learn
 torch
+fastapi[standard]

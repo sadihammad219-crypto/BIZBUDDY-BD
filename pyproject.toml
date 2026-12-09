@@ -3,6 +3,7 @@ name = "bizbuddy-bd"
 version = "0.1.0"
 requires-python = ">=3.13"
 dependencies = [
+    "fastapi[standard]>=0.166.0",
     "joblib>=1.6.0",
     "pandas>=3.1.2",
     "plotly>=7.2.0",
