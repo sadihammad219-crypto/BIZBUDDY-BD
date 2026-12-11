@@ -1,0 +1,23 @@
+from fastapi import FastAPI
+
+from app.api.routes.health import router as health_router
+from app.api.routes.products import router as products_router
+
+
+app = FastAPI(
+    title="BizBuddy BD API",
+    description="AI-powered Business Intelligence Backend for Bangladeshi Retail Businesses.",
+    version="0.1.0",
+)
+
+app.include_router(health_router)
+app.include_router(products_router)
+
+
+@app.get("/", tags=["Root"])
+def root():
+    return {
+        "message": "Welcome to BizBuddy BD API",
+        "docs": "/docs",
+        "health": "/health",
+    }
