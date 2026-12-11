@@ -24,8 +24,14 @@ dashboard = st.Page(
     default=True,
 )
 
+sales = st.Page(
+    "pages/sales.py",
+    title="Sales",
+    icon=":material/thumb_up:",
+)
+
 page = st.navigation(
-    [dashboard],
+    [dashboard, sales],
     position="sidebar",
 )
 
