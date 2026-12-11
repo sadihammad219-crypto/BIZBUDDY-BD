@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import sqlite3
+from datetime import date
 from contextlib import contextmanager
 from typing import Iterator
 
@@ -124,3 +125,170 @@ def delete_product(product_id: str) -> bool:
             )
 
     return cursor.rowcount > 0
+
+
+# SALES_QUERY_FUNCTIONS
+
+
+def _build_sales_filters(
+    product_id: str | None = None,
+    start_date: date | None = None,
+    end_date: date | None = None,
+) -> tuple[str, list]:
+    conditions = []
+    parameters = []
+
+    if product_id is not None:
+        conditions.append("s.product_id = ?")
+        parameters.append(product_id)
+
+    if start_date is not None:
+        conditions.append("s.transaction_date >= ?")
+        parameters.append(start_date.isoformat())
+
+    if end_date is not None:
+        conditions.append(
+            "s.transaction_date < date(?, '+1 day')"
+        )
+        parameters.append(end_date.isoformat())
+
+    where_clause = (
+        " WHERE " + " AND ".join(conditions)
+        if conditions
+        else ""
+    )
+
+    return where_clause, parameters
+
+
+def list_sales(
+    limit: int = 50,
+    offset: int = 0,
+    product_id: str | None = None,
+    start_date: date | None = None,
+    end_date: date | None = None,
+) -> tuple[list[dict], int]:
+    where_clause, parameters = _build_sales_filters(
+        product_id,
+        start_date,
+        end_date,
+    )
+
+    with _database_connection() as connection:
+        total = connection.execute(
+            f"SELECT COUNT(*) FROM sales s{where_clause}",
+            parameters,
+        ).fetchone()[0]
+
+        rows = connection.execute(
+            f"""
+            SELECT
+                s.sale_id,
+                s.transaction_id,
+                s.transaction_date,
+                s.product_id,
+                p.product_name,
+                s.quantity,
+                s.unit_price,
+                s.unit_cost,
+                s.discount_amount,
+                s.quantity * s.unit_price AS gross_revenue,
+                s.quantity * s.unit_price - s.discount_amount
+                    AS net_revenue,
+                s.quantity * s.unit_price
+                    - s.discount_amount
+                    - s.quantity * s.unit_cost AS gross_profit
+            FROM sales s
+            JOIN products p ON p.product_id = s.product_id
+            {where_clause}
+            ORDER BY s.transaction_date DESC, s.sale_id DESC
+            LIMIT ? OFFSET ?
+            """,
+            [*parameters, limit, offset],
+        ).fetchall()
+
+    return [dict(row) for row in rows], total
+
+
+def get_sale(sale_id: str) -> dict | None:
+    with _database_connection() as connection:
+        row = connection.execute(
+            """
+            SELECT
+                s.sale_id,
+                s.transaction_id,
+                s.transaction_date,
+                s.product_id,
+                p.product_name,
+                s.quantity,
+                s.unit_price,
+                s.unit_cost,
+                s.discount_amount,
+                s.quantity * s.unit_price AS gross_revenue,
+                s.quantity * s.unit_price - s.discount_amount
+                    AS net_revenue,
+                s.quantity * s.unit_price
+                    - s.discount_amount
+                    - s.quantity * s.unit_cost AS gross_profit
+            FROM sales s
+            JOIN products p ON p.product_id = s.product_id
+            WHERE s.sale_id = ?
+            """,
+            (sale_id,),
+        ).fetchone()
+
+    return dict(row) if row else None
+
+
+def get_sales_summary(
+    product_id: str | None = None,
+    start_date: date | None = None,
+    end_date: date | None = None,
+) -> dict:
+    where_clause, parameters = _build_sales_filters(
+        product_id,
+        start_date,
+        end_date,
+    )
+
+    with _database_connection() as connection:
+        row = connection.execute(
+            f"""
+            SELECT
+                COUNT(*) AS sales_records,
+                COUNT(DISTINCT s.transaction_id) AS transactions,
+                COALESCE(SUM(s.quantity), 0) AS units_sold,
+                COALESCE(
+                    SUM(s.quantity * s.unit_price), 0
+                ) AS gross_revenue,
+                COALESCE(
+                    SUM(s.discount_amount), 0
+                ) AS total_discount,
+                COALESCE(
+                    SUM(s.quantity * s.unit_price - s.discount_amount), 0
+                ) AS net_revenue,
+                COALESCE(
+                    SUM(s.quantity * s.unit_cost), 0
+                ) AS cost_of_goods_sold,
+                COALESCE(
+                    SUM(
+                        s.quantity * s.unit_price
+                        - s.discount_amount
+                        - s.quantity * s.unit_cost
+                    ), 0
+                ) AS gross_profit
+            FROM sales s
+            {where_clause}
+            """,
+            parameters,
+        ).fetchone()
+
+    result = dict(row)
+
+    result["average_transaction_value"] = (
+        result["net_revenue"] / result["transactions"]
+        if result["transactions"]
+        else 0.0
+    )
+
+    return result
