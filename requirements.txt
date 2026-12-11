@@ -4,3 +4,4 @@ joblib
 scikit-learn
 torch
 fastapi[standard]
+python-dotenv
