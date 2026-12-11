@@ -5,6 +5,7 @@ from app.api.routes.sales import router as sales_router
 from app.api.routes.inventory import router as inventory_router
 from app.api.routes.feedback import router as feedback_router
 from app.api.routes.analytics import router as analytics_router
+from app.api.routes.agent import router as agent_router
 from app.api.routes.products import router as products_router
 
 
@@ -20,6 +21,7 @@ app.include_router(sales_router)
 app.include_router(inventory_router)
 app.include_router(feedback_router)
 app.include_router(analytics_router)
+app.include_router(agent_router)
 
 
 @app.get("/", tags=["Root"])
