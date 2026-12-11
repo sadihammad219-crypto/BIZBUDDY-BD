@@ -2,6 +2,7 @@ from fastapi import FastAPI
 
 from app.api.routes.health import router as health_router
 from app.api.routes.sales import router as sales_router
+from app.api.routes.inventory import router as inventory_router
 from app.api.routes.products import router as products_router
 
 
@@ -14,6 +15,7 @@ app = FastAPI(
 app.include_router(health_router)
 app.include_router(products_router)
 app.include_router(sales_router)
+app.include_router(inventory_router)
 
 
 @app.get("/", tags=["Root"])
