@@ -5,3 +5,5 @@ scikit-learn
 torch
 fastapi[standard]
 python-dotenv
+streamlit
+requests
