@@ -7,7 +7,7 @@ services:
     region: singapore
     dockerfilePath: ./Dockerfile
     dockerContext: .
-    dockerCommand: uvicorn app.main:app --host 0.0.0.0 --port 10000
+    dockerCommand: /app/scripts/docker-entrypoint.sh uvicorn app.main:app --host 0.0.0.0 --port 10000
     healthCheckPath: /health
     autoDeployTrigger: commit
     envVars:
@@ -15,6 +15,8 @@ services:
         value: "10000"
       - key: PYTHONUNBUFFERED
         value: "1"
+      - key: BIZBUDDY_SKIP_DB_INIT
+        value: "0"
       - key: GROQ_API_KEY
         sync: false
       - key: GROQ_MODEL
