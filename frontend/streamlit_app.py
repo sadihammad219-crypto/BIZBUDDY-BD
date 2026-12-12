@@ -27,7 +27,7 @@ dashboard = st.Page(
 sales = st.Page(
     "pages/sales.py",
     title="Sales",
-    icon=":material/thumb_up:",
+    icon=":material/trending_up:",
 )
 
 inventory = st.Page(
@@ -42,8 +42,14 @@ customers = st.Page(
     icon=":material/groups:",
 )
 
+ai_assistant = st.Page(
+    "pages/ai_assistant.py",
+    title="AI Assistant",
+    icon=":material/smart_toy:",
+)
+
 page = st.navigation(
-    [dashboard, sales, inventory, customers],
+    [dashboard, sales, inventory, customers, ai_assistant],
     position="sidebar",
 )
 
