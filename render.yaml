@@ -19,11 +19,6 @@ services:
         sync: false
       - key: GROQ_MODEL
         value: openai/gpt-oss-120b
-      - key: BIZBUDDY_PUBLIC_API_URL
-        fromService:
-          type: web
-          name: bizbuddy-bd-api
-          envVarKey: RENDER_EXTERNAL_URL
 
   # Streamlit frontend
   - type: web
@@ -45,7 +40,7 @@ services:
         fromService:
           type: web
           name: bizbuddy-bd-api
-          envVarKey: BIZBUDDY_PUBLIC_API_URL
+          envVarKey: RENDER_EXTERNAL_URL
       - key: BIZBUDDY_SKIP_DB_INIT
         value: "1"
       - key: STREAMLIT_BROWSER_GATHER_USAGE_STATS
