@@ -24,28 +24,34 @@ def health_check() -> HealthResponse:
             detail="SQLite database not found.",
         )
 
+    connection = None
     try:
-        with sqlite3.connect(DEFAULT_DATABASE_PATH, timeout=3) as connection:
-            tables = {
-                row[0]
-                for row in connection.execute(
-                    "SELECT name FROM sqlite_master WHERE type = 'table'"
-                )
-            }
+        connection = sqlite3.connect(DEFAULT_DATABASE_PATH, timeout=3)
 
-            missing_tables = REQUIRED_TABLES - tables
+        tables = {
+            row[0]
+            for row in connection.execute(
+                "SELECT name FROM sqlite_master WHERE type = 'table'"
+            )
+        }
 
-            if missing_tables:
-                raise HTTPException(
-                    status_code=503,
-                    detail=f"Missing database tables: {sorted(missing_tables)}",
-                )
+        missing_tables = REQUIRED_TABLES - tables
+
+        if missing_tables:
+            raise HTTPException(
+                status_code=503,
+                detail=f"Missing database tables: {sorted(missing_tables)}",
+            )
 
     except sqlite3.Error as exc:
         raise HTTPException(
             status_code=503,
             detail="SQLite database is unavailable.",
         ) from exc
+
+    finally:
+        if connection is not None:
+            connection.close()
 
     return HealthResponse(
         status="ok",
