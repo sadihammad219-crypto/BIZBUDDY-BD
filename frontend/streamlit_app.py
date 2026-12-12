@@ -36,8 +36,14 @@ inventory = st.Page(
     icon=":material/inventory_2:",
 )
 
+customers = st.Page(
+    "pages/customers.py",
+    title="Customers",
+    icon=":material/groups:",
+)
+
 page = st.navigation(
-    [dashboard, sales, inventory],
+    [dashboard, sales, inventory, customers],
     position="sidebar",
 )
 
