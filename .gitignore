@@ -3,29 +3,55 @@ __pycache__/
 *.py[cod]
 *.egg-info/
 
-# Virtual Environment
+# Virtual environments
 .venv/
 
-# Environment Variables
+# Environment secrets
 .env
 .env.*
 !.env.example
 
-# Databases
+# Local databases and persistent state
+data/database/
 *.db
 *.sqlite3
+*.sqlite3-shm
+*.sqlite3-wal
 
-# Raw and processed data
+# Raw data
 data/raw/*
 !data/raw/.gitkeep
+
+# Processed data (only deployment artifacts are tracked)
 data/processed/*
 !data/processed/.gitkeep
+!data/processed/business_metrics.csv
+!data/processed/daily_sales.csv
+!data/processed/monthly_sales.csv
+!data/processed/product_performance.csv
+!data/processed/category_performance.csv
+!data/processed/daily_product_demand.csv
 
 # Model artifacts
 models/*
 !models/.gitkeep
 
-# Jupyter
+# Reports (only runtime artifacts are tracked)
+reports/*
+!reports/forecasting/
+reports/forecasting/*
+!reports/forecasting/next_30_days_forecast.csv
+!reports/sentiment/
+reports/sentiment/*
+!reports/sentiment/feedback_sentiment_predictions.csv
+
+# Tests and coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Notebooks
 .ipynb_checkpoints/
 
 # IDE
@@ -35,6 +61,3 @@ models/*
 # OS
 .DS_Store
 Thumbs.db
-
-# Generated reports
-reports/

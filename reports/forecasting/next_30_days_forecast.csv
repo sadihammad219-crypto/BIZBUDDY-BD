@@ -1,0 +1,721 @@
+forecast_date,days_ahead,product_id,category,unit,predicted_quantity
+2026-12-09,1,P001,Staples,kg,36.146
+2026-12-09,1,P002,Staples,kg,18.567
+2026-12-09,1,P003,Groceries,kg,12.544
+2026-12-09,1,P004,Groceries,kg,8.492
+2026-12-09,1,P005,Cooking Essentials,litre,16.928
+2026-12-09,1,P006,Cooking Essentials,kg,10.636
+2026-12-09,1,P007,Cooking Essentials,kg,8.652
+2026-12-09,1,P008,Staples,kg,12.718
+2026-12-09,1,P009,Beverages,pack,6.42
+2026-12-09,1,P010,Dairy,pack,3.242
+2026-12-09,1,P011,Dairy,pcs,36.537
+2026-12-09,1,P012,Vegetables,kg,19.136
+2026-12-09,1,P013,Vegetables,kg,16.84
+2026-12-09,1,P014,Vegetables,kg,4.854
+2026-12-09,1,P015,Personal Care,bar,9.132
+2026-12-09,1,P016,Household,pack,7.107
+2026-12-09,1,P017,Personal Care,sachet,22.469
+2026-12-09,1,P018,Personal Care,tube,4.091
+2026-12-09,1,P019,Snacks,pack,16.886
+2026-12-09,1,P020,Snacks,pack,15.107
+2026-12-09,1,P021,Beverages,bottle,12.88
+2026-12-09,1,P022,Beverages,bottle,8.859
+2026-12-09,1,P023,Household,box,3.299
+2026-12-09,1,P024,Cooking Essentials,pack,8.229
+2026-12-10,2,P001,Staples,kg,36.316
+2026-12-10,2,P002,Staples,kg,18.611
+2026-12-10,2,P003,Groceries,kg,12.604
+2026-12-10,2,P004,Groceries,kg,8.466
+2026-12-10,2,P005,Cooking Essentials,litre,16.92
+2026-12-10,2,P006,Cooking Essentials,kg,10.597
+2026-12-10,2,P007,Cooking Essentials,kg,8.919
+2026-12-10,2,P008,Staples,kg,12.578
+2026-12-10,2,P009,Beverages,pack,6.703
+2026-12-10,2,P010,Dairy,pack,3.584
+2026-12-10,2,P011,Dairy,pcs,36.595
+2026-12-10,2,P012,Vegetables,kg,20.39
+2026-12-10,2,P013,Vegetables,kg,17.81
+2026-12-10,2,P014,Vegetables,kg,4.975
+2026-12-10,2,P015,Personal Care,bar,9.433
+2026-12-10,2,P016,Household,pack,7.754
+2026-12-10,2,P017,Personal Care,sachet,22.647
+2026-12-10,2,P018,Personal Care,tube,4.456
+2026-12-10,2,P019,Snacks,pack,16.899
+2026-12-10,2,P020,Snacks,pack,14.911
+2026-12-10,2,P021,Beverages,bottle,12.093
+2026-12-10,2,P022,Beverages,bottle,8.893
+2026-12-10,2,P023,Household,box,3.548
+2026-12-10,2,P024,Cooking Essentials,pack,8.87
+2026-12-11,3,P001,Staples,kg,40.181
+2026-12-11,3,P002,Staples,kg,21.671
+2026-12-11,3,P003,Groceries,kg,13.455
+2026-12-11,3,P004,Groceries,kg,9.533
+2026-12-11,3,P005,Cooking Essentials,litre,17.023
+2026-12-11,3,P006,Cooking Essentials,kg,12.049
+2026-12-11,3,P007,Cooking Essentials,kg,9.543
+2026-12-11,3,P008,Staples,kg,13.474
+2026-12-11,3,P009,Beverages,pack,6.83
+2026-12-11,3,P010,Dairy,pack,3.424
+2026-12-11,3,P011,Dairy,pcs,41.713
+2026-12-11,3,P012,Vegetables,kg,22.375
+2026-12-11,3,P013,Vegetables,kg,20.789
+2026-12-11,3,P014,Vegetables,kg,5.136
+2026-12-11,3,P015,Personal Care,bar,10.32
+2026-12-11,3,P016,Household,pack,7.829
+2026-12-11,3,P017,Personal Care,sachet,25.684
+2026-12-11,3,P018,Personal Care,tube,4.932
+2026-12-11,3,P019,Snacks,pack,16.349
+2026-12-11,3,P020,Snacks,pack,16.152
+2026-12-11,3,P021,Beverages,bottle,13.935
+2026-12-11,3,P022,Beverages,bottle,9.703
+2026-12-11,3,P023,Household,box,3.808
+2026-12-11,3,P024,Cooking Essentials,pack,9.28
+2026-12-12,4,P001,Staples,kg,38.233
+2026-12-12,4,P002,Staples,kg,18.981
+2026-12-12,4,P003,Groceries,kg,12.798
+2026-12-12,4,P004,Groceries,kg,9.015
+2026-12-12,4,P005,Cooking Essentials,litre,17.558
+2026-12-12,4,P006,Cooking Essentials,kg,11.975
+2026-12-12,4,P007,Cooking Essentials,kg,9.616
+2026-12-12,4,P008,Staples,kg,13.376
+2026-12-12,4,P009,Beverages,pack,6.362
+2026-12-12,4,P010,Dairy,pack,3.553
+2026-12-12,4,P011,Dairy,pcs,40.469
+2026-12-12,4,P012,Vegetables,kg,22.397
+2026-12-12,4,P013,Vegetables,kg,20.429
+2026-12-12,4,P014,Vegetables,kg,4.924
+2026-12-12,4,P015,Personal Care,bar,11.668
+2026-12-12,4,P016,Household,pack,7.052
+2026-12-12,4,P017,Personal Care,sachet,25.601
+2026-12-12,4,P018,Personal Care,tube,5.095
+2026-12-12,4,P019,Snacks,pack,17.728
+2026-12-12,4,P020,Snacks,pack,15.354
+2026-12-12,4,P021,Beverages,bottle,13.408
+2026-12-12,4,P022,Beverages,bottle,9.607
+2026-12-12,4,P023,Household,box,3.899
+2026-12-12,4,P024,Cooking Essentials,pack,8.81
+2026-12-13,5,P001,Staples,kg,36.308
+2026-12-13,5,P002,Staples,kg,18.521
+2026-12-13,5,P003,Groceries,kg,12.429
+2026-12-13,5,P004,Groceries,kg,8.306
+2026-12-13,5,P005,Cooking Essentials,litre,16.642
+2026-12-13,5,P006,Cooking Essentials,kg,11.28
+2026-12-13,5,P007,Cooking Essentials,kg,8.08
+2026-12-13,5,P008,Staples,kg,11.926
+2026-12-13,5,P009,Beverages,pack,6.634
+2026-12-13,5,P010,Dairy,pack,3.282
+2026-12-13,5,P011,Dairy,pcs,35.224
+2026-12-13,5,P012,Vegetables,kg,19.98
+2026-12-13,5,P013,Vegetables,kg,17.732
+2026-12-13,5,P014,Vegetables,kg,4.97
+2026-12-13,5,P015,Personal Care,bar,11.415
+2026-12-13,5,P016,Household,pack,6.875
+2026-12-13,5,P017,Personal Care,sachet,24.924
+2026-12-13,5,P018,Personal Care,tube,4.652
+2026-12-13,5,P019,Snacks,pack,17.422
+2026-12-13,5,P020,Snacks,pack,15.653
+2026-12-13,5,P021,Beverages,bottle,12.502
+2026-12-13,5,P022,Beverages,bottle,8.194
+2026-12-13,5,P023,Household,box,3.24
+2026-12-13,5,P024,Cooking Essentials,pack,8.434
+2026-12-14,6,P001,Staples,kg,35.386
+2026-12-14,6,P002,Staples,kg,19.024
+2026-12-14,6,P003,Groceries,kg,12.304
+2026-12-14,6,P004,Groceries,kg,8.219
+2026-12-14,6,P005,Cooking Essentials,litre,17.348
+2026-12-14,6,P006,Cooking Essentials,kg,11.454
+2026-12-14,6,P007,Cooking Essentials,kg,8.555
+2026-12-14,6,P008,Staples,kg,12.268
+2026-12-14,6,P009,Beverages,pack,6.951
+2026-12-14,6,P010,Dairy,pack,3.264
+2026-12-14,6,P011,Dairy,pcs,35.023
+2026-12-14,6,P012,Vegetables,kg,20.332
+2026-12-14,6,P013,Vegetables,kg,17.658
+2026-12-14,6,P014,Vegetables,kg,5.708
+2026-12-14,6,P015,Personal Care,bar,11.057
+2026-12-14,6,P016,Household,pack,7.289
+2026-12-14,6,P017,Personal Care,sachet,26.061
+2026-12-14,6,P018,Personal Care,tube,4.144
+2026-12-14,6,P019,Snacks,pack,17.476
+2026-12-14,6,P020,Snacks,pack,16.019
+2026-12-14,6,P021,Beverages,bottle,12.183
+2026-12-14,6,P022,Beverages,bottle,8.314
+2026-12-14,6,P023,Household,box,3.101
+2026-12-14,6,P024,Cooking Essentials,pack,8.273
+2026-12-15,7,P001,Staples,kg,35.766
+2026-12-15,7,P002,Staples,kg,18.939
+2026-12-15,7,P003,Groceries,kg,12.109
+2026-12-15,7,P004,Groceries,kg,8.247
+2026-12-15,7,P005,Cooking Essentials,litre,17.263
+2026-12-15,7,P006,Cooking Essentials,kg,11.581
+2026-12-15,7,P007,Cooking Essentials,kg,9.017
+2026-12-15,7,P008,Staples,kg,12.221
+2026-12-15,7,P009,Beverages,pack,6.489
+2026-12-15,7,P010,Dairy,pack,3.306
+2026-12-15,7,P011,Dairy,pcs,35.362
+2026-12-15,7,P012,Vegetables,kg,20.52
+2026-12-15,7,P013,Vegetables,kg,18.491
+2026-12-15,7,P014,Vegetables,kg,5.129
+2026-12-15,7,P015,Personal Care,bar,10.583
+2026-12-15,7,P016,Household,pack,7.434
+2026-12-15,7,P017,Personal Care,sachet,23.698
+2026-12-15,7,P018,Personal Care,tube,4.547
+2026-12-15,7,P019,Snacks,pack,16.782
+2026-12-15,7,P020,Snacks,pack,16.384
+2026-12-15,7,P021,Beverages,bottle,12.243
+2026-12-15,7,P022,Beverages,bottle,8.513
+2026-12-15,7,P023,Household,box,3.392
+2026-12-15,7,P024,Cooking Essentials,pack,8.312
+2026-12-16,8,P001,Staples,kg,36.229
+2026-12-16,8,P002,Staples,kg,18.164
+2026-12-16,8,P003,Groceries,kg,12.515
+2026-12-16,8,P004,Groceries,kg,8.355
+2026-12-16,8,P005,Cooking Essentials,litre,17.135
+2026-12-16,8,P006,Cooking Essentials,kg,11.193
+2026-12-16,8,P007,Cooking Essentials,kg,9.035
+2026-12-16,8,P008,Staples,kg,12.594
+2026-12-16,8,P009,Beverages,pack,6.857
+2026-12-16,8,P010,Dairy,pack,3.612
+2026-12-16,8,P011,Dairy,pcs,36.155
+2026-12-16,8,P012,Vegetables,kg,20.964
+2026-12-16,8,P013,Vegetables,kg,18.189
+2026-12-16,8,P014,Vegetables,kg,5.563
+2026-12-16,8,P015,Personal Care,bar,11.165
+2026-12-16,8,P016,Household,pack,7.742
+2026-12-16,8,P017,Personal Care,sachet,22.754
+2026-12-16,8,P018,Personal Care,tube,4.577
+2026-12-16,8,P019,Snacks,pack,17.311
+2026-12-16,8,P020,Snacks,pack,16.617
+2026-12-16,8,P021,Beverages,bottle,11.991
+2026-12-16,8,P022,Beverages,bottle,8.81
+2026-12-16,8,P023,Household,box,3.661
+2026-12-16,8,P024,Cooking Essentials,pack,8.336
+2026-12-17,9,P001,Staples,kg,35.999
+2026-12-17,9,P002,Staples,kg,18.417
+2026-12-17,9,P003,Groceries,kg,12.602
+2026-12-17,9,P004,Groceries,kg,8.309
+2026-12-17,9,P005,Cooking Essentials,litre,16.998
+2026-12-17,9,P006,Cooking Essentials,kg,10.845
+2026-12-17,9,P007,Cooking Essentials,kg,8.828
+2026-12-17,9,P008,Staples,kg,12.403
+2026-12-17,9,P009,Beverages,pack,6.717
+2026-12-17,9,P010,Dairy,pack,3.768
+2026-12-17,9,P011,Dairy,pcs,36.987
+2026-12-17,9,P012,Vegetables,kg,20.511
+2026-12-17,9,P013,Vegetables,kg,18.5
+2026-12-17,9,P014,Vegetables,kg,5.476
+2026-12-17,9,P015,Personal Care,bar,10.601
+2026-12-17,9,P016,Household,pack,7.136
+2026-12-17,9,P017,Personal Care,sachet,22.561
+2026-12-17,9,P018,Personal Care,tube,4.454
+2026-12-17,9,P019,Snacks,pack,17.355
+2026-12-17,9,P020,Snacks,pack,16.177
+2026-12-17,9,P021,Beverages,bottle,12.217
+2026-12-17,9,P022,Beverages,bottle,8.592
+2026-12-17,9,P023,Household,box,3.852
+2026-12-17,9,P024,Cooking Essentials,pack,8.253
+2026-12-18,10,P001,Staples,kg,42.436
+2026-12-18,10,P002,Staples,kg,21.975
+2026-12-18,10,P003,Groceries,kg,13.521
+2026-12-18,10,P004,Groceries,kg,8.892
+2026-12-18,10,P005,Cooking Essentials,litre,18.843
+2026-12-18,10,P006,Cooking Essentials,kg,12.311
+2026-12-18,10,P007,Cooking Essentials,kg,9.429
+2026-12-18,10,P008,Staples,kg,13.944
+2026-12-18,10,P009,Beverages,pack,6.574
+2026-12-18,10,P010,Dairy,pack,3.695
+2026-12-18,10,P011,Dairy,pcs,41.177
+2026-12-18,10,P012,Vegetables,kg,22.72
+2026-12-18,10,P013,Vegetables,kg,21.516
+2026-12-18,10,P014,Vegetables,kg,5.554
+2026-12-18,10,P015,Personal Care,bar,11.7
+2026-12-18,10,P016,Household,pack,7.96
+2026-12-18,10,P017,Personal Care,sachet,27.579
+2026-12-18,10,P018,Personal Care,tube,4.519
+2026-12-18,10,P019,Snacks,pack,19.179
+2026-12-18,10,P020,Snacks,pack,17.569
+2026-12-18,10,P021,Beverages,bottle,13.604
+2026-12-18,10,P022,Beverages,bottle,9.785
+2026-12-18,10,P023,Household,box,3.762
+2026-12-18,10,P024,Cooking Essentials,pack,9.304
+2026-12-19,11,P001,Staples,kg,40.325
+2026-12-19,11,P002,Staples,kg,22.052
+2026-12-19,11,P003,Groceries,kg,12.62
+2026-12-19,11,P004,Groceries,kg,8.713
+2026-12-19,11,P005,Cooking Essentials,litre,19.607
+2026-12-19,11,P006,Cooking Essentials,kg,11.395
+2026-12-19,11,P007,Cooking Essentials,kg,9.227
+2026-12-19,11,P008,Staples,kg,13.249
+2026-12-19,11,P009,Beverages,pack,6.447
+2026-12-19,11,P010,Dairy,pack,3.566
+2026-12-19,11,P011,Dairy,pcs,39.813
+2026-12-19,11,P012,Vegetables,kg,22.586
+2026-12-19,11,P013,Vegetables,kg,20.649
+2026-12-19,11,P014,Vegetables,kg,5.541
+2026-12-19,11,P015,Personal Care,bar,11.079
+2026-12-19,11,P016,Household,pack,7.379
+2026-12-19,11,P017,Personal Care,sachet,27.195
+2026-12-19,11,P018,Personal Care,tube,4.904
+2026-12-19,11,P019,Snacks,pack,19.505
+2026-12-19,11,P020,Snacks,pack,18.295
+2026-12-19,11,P021,Beverages,bottle,12.463
+2026-12-19,11,P022,Beverages,bottle,9.691
+2026-12-19,11,P023,Household,box,3.956
+2026-12-19,11,P024,Cooking Essentials,pack,8.885
+2026-12-20,12,P001,Staples,kg,35.733
+2026-12-20,12,P002,Staples,kg,17.543
+2026-12-20,12,P003,Groceries,kg,12.434
+2026-12-20,12,P004,Groceries,kg,8.291
+2026-12-20,12,P005,Cooking Essentials,litre,16.305
+2026-12-20,12,P006,Cooking Essentials,kg,11.419
+2026-12-20,12,P007,Cooking Essentials,kg,8.587
+2026-12-20,12,P008,Staples,kg,11.868
+2026-12-20,12,P009,Beverages,pack,6.996
+2026-12-20,12,P010,Dairy,pack,3.423
+2026-12-20,12,P011,Dairy,pcs,36.682
+2026-12-20,12,P012,Vegetables,kg,20.582
+2026-12-20,12,P013,Vegetables,kg,17.639
+2026-12-20,12,P014,Vegetables,kg,5.419
+2026-12-20,12,P015,Personal Care,bar,11.368
+2026-12-20,12,P016,Household,pack,7.065
+2026-12-20,12,P017,Personal Care,sachet,25.169
+2026-12-20,12,P018,Personal Care,tube,4.52
+2026-12-20,12,P019,Snacks,pack,16.355
+2026-12-20,12,P020,Snacks,pack,15.214
+2026-12-20,12,P021,Beverages,bottle,12.164
+2026-12-20,12,P022,Beverages,bottle,8.18
+2026-12-20,12,P023,Household,box,3.775
+2026-12-20,12,P024,Cooking Essentials,pack,8.42
+2026-12-21,13,P001,Staples,kg,37.403
+2026-12-21,13,P002,Staples,kg,18.214
+2026-12-21,13,P003,Groceries,kg,12.221
+2026-12-21,13,P004,Groceries,kg,8.598
+2026-12-21,13,P005,Cooking Essentials,litre,16.609
+2026-12-21,13,P006,Cooking Essentials,kg,11.049
+2026-12-21,13,P007,Cooking Essentials,kg,8.758
+2026-12-21,13,P008,Staples,kg,12.011
+2026-12-21,13,P009,Beverages,pack,7.407
+2026-12-21,13,P010,Dairy,pack,3.374
+2026-12-21,13,P011,Dairy,pcs,36.956
+2026-12-21,13,P012,Vegetables,kg,20.239
+2026-12-21,13,P013,Vegetables,kg,17.877
+2026-12-21,13,P014,Vegetables,kg,5.676
+2026-12-21,13,P015,Personal Care,bar,10.98
+2026-12-21,13,P016,Household,pack,7.054
+2026-12-21,13,P017,Personal Care,sachet,24.987
+2026-12-21,13,P018,Personal Care,tube,4.239
+2026-12-21,13,P019,Snacks,pack,18.086
+2026-12-21,13,P020,Snacks,pack,15.771
+2026-12-21,13,P021,Beverages,bottle,12.269
+2026-12-21,13,P022,Beverages,bottle,8.17
+2026-12-21,13,P023,Household,box,3.768
+2026-12-21,13,P024,Cooking Essentials,pack,8.642
+2026-12-22,14,P001,Staples,kg,37.256
+2026-12-22,14,P002,Staples,kg,18.251
+2026-12-22,14,P003,Groceries,kg,12.227
+2026-12-22,14,P004,Groceries,kg,8.575
+2026-12-22,14,P005,Cooking Essentials,litre,17.016
+2026-12-22,14,P006,Cooking Essentials,kg,11.228
+2026-12-22,14,P007,Cooking Essentials,kg,8.823
+2026-12-22,14,P008,Staples,kg,12.046
+2026-12-22,14,P009,Beverages,pack,7.178
+2026-12-22,14,P010,Dairy,pack,3.3
+2026-12-22,14,P011,Dairy,pcs,36.849
+2026-12-22,14,P012,Vegetables,kg,19.831
+2026-12-22,14,P013,Vegetables,kg,18.254
+2026-12-22,14,P014,Vegetables,kg,5.5
+2026-12-22,14,P015,Personal Care,bar,10.788
+2026-12-22,14,P016,Household,pack,6.539
+2026-12-22,14,P017,Personal Care,sachet,22.824
+2026-12-22,14,P018,Personal Care,tube,4.321
+2026-12-22,14,P019,Snacks,pack,17.873
+2026-12-22,14,P020,Snacks,pack,15.992
+2026-12-22,14,P021,Beverages,bottle,12.232
+2026-12-22,14,P022,Beverages,bottle,8.679
+2026-12-22,14,P023,Household,box,3.693
+2026-12-22,14,P024,Cooking Essentials,pack,8.499
+2026-12-23,15,P001,Staples,kg,36.721
+2026-12-23,15,P002,Staples,kg,17.757
+2026-12-23,15,P003,Groceries,kg,12.478
+2026-12-23,15,P004,Groceries,kg,8.382
+2026-12-23,15,P005,Cooking Essentials,litre,16.143
+2026-12-23,15,P006,Cooking Essentials,kg,10.8
+2026-12-23,15,P007,Cooking Essentials,kg,8.889
+2026-12-23,15,P008,Staples,kg,12.32
+2026-12-23,15,P009,Beverages,pack,7.165
+2026-12-23,15,P010,Dairy,pack,3.434
+2026-12-23,15,P011,Dairy,pcs,36.785
+2026-12-23,15,P012,Vegetables,kg,20.12
+2026-12-23,15,P013,Vegetables,kg,17.593
+2026-12-23,15,P014,Vegetables,kg,5.319
+2026-12-23,15,P015,Personal Care,bar,10.685
+2026-12-23,15,P016,Household,pack,7.451
+2026-12-23,15,P017,Personal Care,sachet,22.627
+2026-12-23,15,P018,Personal Care,tube,4.175
+2026-12-23,15,P019,Snacks,pack,17.82
+2026-12-23,15,P020,Snacks,pack,15.675
+2026-12-23,15,P021,Beverages,bottle,12.237
+2026-12-23,15,P022,Beverages,bottle,8.672
+2026-12-23,15,P023,Household,box,3.956
+2026-12-23,15,P024,Cooking Essentials,pack,8.633
+2026-12-24,16,P001,Staples,kg,36.937
+2026-12-24,16,P002,Staples,kg,17.973
+2026-12-24,16,P003,Groceries,kg,12.41
+2026-12-24,16,P004,Groceries,kg,8.569
+2026-12-24,16,P005,Cooking Essentials,litre,15.941
+2026-12-24,16,P006,Cooking Essentials,kg,10.762
+2026-12-24,16,P007,Cooking Essentials,kg,8.874
+2026-12-24,16,P008,Staples,kg,12.307
+2026-12-24,16,P009,Beverages,pack,6.75
+2026-12-24,16,P010,Dairy,pack,3.709
+2026-12-24,16,P011,Dairy,pcs,37.019
+2026-12-24,16,P012,Vegetables,kg,19.851
+2026-12-24,16,P013,Vegetables,kg,17.718
+2026-12-24,16,P014,Vegetables,kg,5.262
+2026-12-24,16,P015,Personal Care,bar,10.583
+2026-12-24,16,P016,Household,pack,7.825
+2026-12-24,16,P017,Personal Care,sachet,22.55
+2026-12-24,16,P018,Personal Care,tube,4.538
+2026-12-24,16,P019,Snacks,pack,17.463
+2026-12-24,16,P020,Snacks,pack,15.536
+2026-12-24,16,P021,Beverages,bottle,12.288
+2026-12-24,16,P022,Beverages,bottle,8.569
+2026-12-24,16,P023,Household,box,3.947
+2026-12-24,16,P024,Cooking Essentials,pack,8.531
+2026-12-25,17,P001,Staples,kg,42.697
+2026-12-25,17,P002,Staples,kg,21.57
+2026-12-25,17,P003,Groceries,kg,12.948
+2026-12-25,17,P004,Groceries,kg,9.003
+2026-12-25,17,P005,Cooking Essentials,litre,19.073
+2026-12-25,17,P006,Cooking Essentials,kg,12.942
+2026-12-25,17,P007,Cooking Essentials,kg,9.21
+2026-12-25,17,P008,Staples,kg,13.608
+2026-12-25,17,P009,Beverages,pack,7.278
+2026-12-25,17,P010,Dairy,pack,3.94
+2026-12-25,17,P011,Dairy,pcs,42.287
+2026-12-25,17,P012,Vegetables,kg,23.49
+2026-12-25,17,P013,Vegetables,kg,21.792
+2026-12-25,17,P014,Vegetables,kg,5.438
+2026-12-25,17,P015,Personal Care,bar,11.883
+2026-12-25,17,P016,Household,pack,8.053
+2026-12-25,17,P017,Personal Care,sachet,27.09
+2026-12-25,17,P018,Personal Care,tube,4.604
+2026-12-25,17,P019,Snacks,pack,19.45
+2026-12-25,17,P020,Snacks,pack,18.992
+2026-12-25,17,P021,Beverages,bottle,13.204
+2026-12-25,17,P022,Beverages,bottle,9.719
+2026-12-25,17,P023,Household,box,4.136
+2026-12-25,17,P024,Cooking Essentials,pack,9.056
+2026-12-26,18,P001,Staples,kg,39.999
+2026-12-26,18,P002,Staples,kg,20.849
+2026-12-26,18,P003,Groceries,kg,12.651
+2026-12-26,18,P004,Groceries,kg,8.777
+2026-12-26,18,P005,Cooking Essentials,litre,19.429
+2026-12-26,18,P006,Cooking Essentials,kg,10.953
+2026-12-26,18,P007,Cooking Essentials,kg,9.28
+2026-12-26,18,P008,Staples,kg,12.951
+2026-12-26,18,P009,Beverages,pack,7.147
+2026-12-26,18,P010,Dairy,pack,3.983
+2026-12-26,18,P011,Dairy,pcs,40.596
+2026-12-26,18,P012,Vegetables,kg,22.894
+2026-12-26,18,P013,Vegetables,kg,21.264
+2026-12-26,18,P014,Vegetables,kg,5.509
+2026-12-26,18,P015,Personal Care,bar,10.804
+2026-12-26,18,P016,Household,pack,7.964
+2026-12-26,18,P017,Personal Care,sachet,28.001
+2026-12-26,18,P018,Personal Care,tube,4.798
+2026-12-26,18,P019,Snacks,pack,20.12
+2026-12-26,18,P020,Snacks,pack,19.033
+2026-12-26,18,P021,Beverages,bottle,12.488
+2026-12-26,18,P022,Beverages,bottle,9.549
+2026-12-26,18,P023,Household,box,4.154
+2026-12-26,18,P024,Cooking Essentials,pack,8.88
+2026-12-27,19,P001,Staples,kg,36.711
+2026-12-27,19,P002,Staples,kg,17.816
+2026-12-27,19,P003,Groceries,kg,12.684
+2026-12-27,19,P004,Groceries,kg,8.669
+2026-12-27,19,P005,Cooking Essentials,litre,15.292
+2026-12-27,19,P006,Cooking Essentials,kg,10.704
+2026-12-27,19,P007,Cooking Essentials,kg,9.026
+2026-12-27,19,P008,Staples,kg,12.623
+2026-12-27,19,P009,Beverages,pack,7.084
+2026-12-27,19,P010,Dairy,pack,4.127
+2026-12-27,19,P011,Dairy,pcs,37.401
+2026-12-27,19,P012,Vegetables,kg,19.595
+2026-12-27,19,P013,Vegetables,kg,17.607
+2026-12-27,19,P014,Vegetables,kg,5.483
+2026-12-27,19,P015,Personal Care,bar,10.24
+2026-12-27,19,P016,Household,pack,7.132
+2026-12-27,19,P017,Personal Care,sachet,25.352
+2026-12-27,19,P018,Personal Care,tube,4.757
+2026-12-27,19,P019,Snacks,pack,16.949
+2026-12-27,19,P020,Snacks,pack,14.85
+2026-12-27,19,P021,Beverages,bottle,12.256
+2026-12-27,19,P022,Beverages,bottle,8.518
+2026-12-27,19,P023,Household,box,3.907
+2026-12-27,19,P024,Cooking Essentials,pack,8.87
+2026-12-28,20,P001,Staples,kg,37.529
+2026-12-28,20,P002,Staples,kg,18.521
+2026-12-28,20,P003,Groceries,kg,12.688
+2026-12-28,20,P004,Groceries,kg,9.068
+2026-12-28,20,P005,Cooking Essentials,litre,16.173
+2026-12-28,20,P006,Cooking Essentials,kg,10.592
+2026-12-28,20,P007,Cooking Essentials,kg,8.91
+2026-12-28,20,P008,Staples,kg,12.528
+2026-12-28,20,P009,Beverages,pack,7.034
+2026-12-28,20,P010,Dairy,pack,3.804
+2026-12-28,20,P011,Dairy,pcs,38.044
+2026-12-28,20,P012,Vegetables,kg,20.116
+2026-12-28,20,P013,Vegetables,kg,18.307
+2026-12-28,20,P014,Vegetables,kg,5.609
+2026-12-28,20,P015,Personal Care,bar,10.164
+2026-12-28,20,P016,Household,pack,7.218
+2026-12-28,20,P017,Personal Care,sachet,24.708
+2026-12-28,20,P018,Personal Care,tube,4.351
+2026-12-28,20,P019,Snacks,pack,17.556
+2026-12-28,20,P020,Snacks,pack,14.996
+2026-12-28,20,P021,Beverages,bottle,12.494
+2026-12-28,20,P022,Beverages,bottle,8.602
+2026-12-28,20,P023,Household,box,3.909
+2026-12-28,20,P024,Cooking Essentials,pack,8.9
+2026-12-29,21,P001,Staples,kg,37.44
+2026-12-29,21,P002,Staples,kg,18.768
+2026-12-29,21,P003,Groceries,kg,12.355
+2026-12-29,21,P004,Groceries,kg,9.087
+2026-12-29,21,P005,Cooking Essentials,litre,15.86
+2026-12-29,21,P006,Cooking Essentials,kg,10.696
+2026-12-29,21,P007,Cooking Essentials,kg,9.1
+2026-12-29,21,P008,Staples,kg,12.257
+2026-12-29,21,P009,Beverages,pack,6.819
+2026-12-29,21,P010,Dairy,pack,3.814
+2026-12-29,21,P011,Dairy,pcs,37.803
+2026-12-29,21,P012,Vegetables,kg,19.879
+2026-12-29,21,P013,Vegetables,kg,18.548
+2026-12-29,21,P014,Vegetables,kg,5.55
+2026-12-29,21,P015,Personal Care,bar,10.407
+2026-12-29,21,P016,Household,pack,7.086
+2026-12-29,21,P017,Personal Care,sachet,22.624
+2026-12-29,21,P018,Personal Care,tube,4.36
+2026-12-29,21,P019,Snacks,pack,17.613
+2026-12-29,21,P020,Snacks,pack,15.075
+2026-12-29,21,P021,Beverages,bottle,12.026
+2026-12-29,21,P022,Beverages,bottle,8.732
+2026-12-29,21,P023,Household,box,3.853
+2026-12-29,21,P024,Cooking Essentials,pack,8.802
+2026-12-30,22,P001,Staples,kg,36.202
+2026-12-30,22,P002,Staples,kg,18.285
+2026-12-30,22,P003,Groceries,kg,12.659
+2026-12-30,22,P004,Groceries,kg,8.807
+2026-12-30,22,P005,Cooking Essentials,litre,16.114
+2026-12-30,22,P006,Cooking Essentials,kg,10.528
+2026-12-30,22,P007,Cooking Essentials,kg,9.137
+2026-12-30,22,P008,Staples,kg,12.227
+2026-12-30,22,P009,Beverages,pack,6.812
+2026-12-30,22,P010,Dairy,pack,3.803
+2026-12-30,22,P011,Dairy,pcs,36.708
+2026-12-30,22,P012,Vegetables,kg,19.859
+2026-12-30,22,P013,Vegetables,kg,18.242
+2026-12-30,22,P014,Vegetables,kg,5.539
+2026-12-30,22,P015,Personal Care,bar,10.617
+2026-12-30,22,P016,Household,pack,7.252
+2026-12-30,22,P017,Personal Care,sachet,22.626
+2026-12-30,22,P018,Personal Care,tube,3.947
+2026-12-30,22,P019,Snacks,pack,18.217
+2026-12-30,22,P020,Snacks,pack,15.175
+2026-12-30,22,P021,Beverages,bottle,12.139
+2026-12-30,22,P022,Beverages,bottle,8.708
+2026-12-30,22,P023,Household,box,4.048
+2026-12-30,22,P024,Cooking Essentials,pack,8.953
+2026-12-31,23,P001,Staples,kg,36.539
+2026-12-31,23,P002,Staples,kg,18.688
+2026-12-31,23,P003,Groceries,kg,12.745
+2026-12-31,23,P004,Groceries,kg,8.777
+2026-12-31,23,P005,Cooking Essentials,litre,16.242
+2026-12-31,23,P006,Cooking Essentials,kg,10.527
+2026-12-31,23,P007,Cooking Essentials,kg,9.064
+2026-12-31,23,P008,Staples,kg,12.052
+2026-12-31,23,P009,Beverages,pack,6.874
+2026-12-31,23,P010,Dairy,pack,3.872
+2026-12-31,23,P011,Dairy,pcs,36.851
+2026-12-31,23,P012,Vegetables,kg,20.062
+2026-12-31,23,P013,Vegetables,kg,18.739
+2026-12-31,23,P014,Vegetables,kg,5.294
+2026-12-31,23,P015,Personal Care,bar,10.567
+2026-12-31,23,P016,Household,pack,7.705
+2026-12-31,23,P017,Personal Care,sachet,22.441
+2026-12-31,23,P018,Personal Care,tube,4.313
+2026-12-31,23,P019,Snacks,pack,17.748
+2026-12-31,23,P020,Snacks,pack,15.502
+2026-12-31,23,P021,Beverages,bottle,12.327
+2026-12-31,23,P022,Beverages,bottle,8.594
+2026-12-31,23,P023,Household,box,4.041
+2026-12-31,23,P024,Cooking Essentials,pack,8.85
+2027-01-01,24,P001,Staples,kg,42.712
+2027-01-01,24,P002,Staples,kg,21.879
+2027-01-01,24,P003,Groceries,kg,14.066
+2027-01-01,24,P004,Groceries,kg,9.511
+2027-01-01,24,P005,Cooking Essentials,litre,18.33
+2027-01-01,24,P006,Cooking Essentials,kg,11.399
+2027-01-01,24,P007,Cooking Essentials,kg,9.871
+2027-01-01,24,P008,Staples,kg,14.28
+2027-01-01,24,P009,Beverages,pack,6.998
+2027-01-01,24,P010,Dairy,pack,3.622
+2027-01-01,24,P011,Dairy,pcs,42.053
+2027-01-01,24,P012,Vegetables,kg,22.972
+2027-01-01,24,P013,Vegetables,kg,21.55
+2027-01-01,24,P014,Vegetables,kg,5.232
+2027-01-01,24,P015,Personal Care,bar,10.994
+2027-01-01,24,P016,Household,pack,7.672
+2027-01-01,24,P017,Personal Care,sachet,26.832
+2027-01-01,24,P018,Personal Care,tube,4.526
+2027-01-01,24,P019,Snacks,pack,18.732
+2027-01-01,24,P020,Snacks,pack,17.574
+2027-01-01,24,P021,Beverages,bottle,13.822
+2027-01-01,24,P022,Beverages,bottle,9.877
+2027-01-01,24,P023,Household,box,4.147
+2027-01-01,24,P024,Cooking Essentials,pack,9.401
+2027-01-02,25,P001,Staples,kg,41.651
+2027-01-02,25,P002,Staples,kg,20.801
+2027-01-02,25,P003,Groceries,kg,13.481
+2027-01-02,25,P004,Groceries,kg,9.209
+2027-01-02,25,P005,Cooking Essentials,litre,18.16
+2027-01-02,25,P006,Cooking Essentials,kg,10.855
+2027-01-02,25,P007,Cooking Essentials,kg,9.345
+2027-01-02,25,P008,Staples,kg,13.584
+2027-01-02,25,P009,Beverages,pack,6.655
+2027-01-02,25,P010,Dairy,pack,3.754
+2027-01-02,25,P011,Dairy,pcs,41.846
+2027-01-02,25,P012,Vegetables,kg,22.33
+2027-01-02,25,P013,Vegetables,kg,21.18
+2027-01-02,25,P014,Vegetables,kg,5.085
+2027-01-02,25,P015,Personal Care,bar,10.697
+2027-01-02,25,P016,Household,pack,6.926
+2027-01-02,25,P017,Personal Care,sachet,28.432
+2027-01-02,25,P018,Personal Care,tube,4.887
+2027-01-02,25,P019,Snacks,pack,18.727
+2027-01-02,25,P020,Snacks,pack,17.107
+2027-01-02,25,P021,Beverages,bottle,13.399
+2027-01-02,25,P022,Beverages,bottle,9.231
+2027-01-02,25,P023,Household,box,4.192
+2027-01-02,25,P024,Cooking Essentials,pack,9.314
+2027-01-03,26,P001,Staples,kg,36.071
+2027-01-03,26,P002,Staples,kg,18.269
+2027-01-03,26,P003,Groceries,kg,12.518
+2027-01-03,26,P004,Groceries,kg,8.713
+2027-01-03,26,P005,Cooking Essentials,litre,16.426
+2027-01-03,26,P006,Cooking Essentials,kg,10.657
+2027-01-03,26,P007,Cooking Essentials,kg,8.717
+2027-01-03,26,P008,Staples,kg,12.392
+2027-01-03,26,P009,Beverages,pack,7.089
+2027-01-03,26,P010,Dairy,pack,3.421
+2027-01-03,26,P011,Dairy,pcs,36.728
+2027-01-03,26,P012,Vegetables,kg,20.042
+2027-01-03,26,P013,Vegetables,kg,17.878
+2027-01-03,26,P014,Vegetables,kg,5.595
+2027-01-03,26,P015,Personal Care,bar,10.871
+2027-01-03,26,P016,Household,pack,6.911
+2027-01-03,26,P017,Personal Care,sachet,25.088
+2027-01-03,26,P018,Personal Care,tube,4.899
+2027-01-03,26,P019,Snacks,pack,17.221
+2027-01-03,26,P020,Snacks,pack,15.776
+2027-01-03,26,P021,Beverages,bottle,12.438
+2027-01-03,26,P022,Beverages,bottle,8.487
+2027-01-03,26,P023,Household,box,3.673
+2027-01-03,26,P024,Cooking Essentials,pack,8.631
+2027-01-04,27,P001,Staples,kg,38.774
+2027-01-04,27,P002,Staples,kg,18.404
+2027-01-04,27,P003,Groceries,kg,12.472
+2027-01-04,27,P004,Groceries,kg,8.606
+2027-01-04,27,P005,Cooking Essentials,litre,16.985
+2027-01-04,27,P006,Cooking Essentials,kg,10.49
+2027-01-04,27,P007,Cooking Essentials,kg,8.641
+2027-01-04,27,P008,Staples,kg,12.345
+2027-01-04,27,P009,Beverages,pack,7.212
+2027-01-04,27,P010,Dairy,pack,3.255
+2027-01-04,27,P011,Dairy,pcs,37.691
+2027-01-04,27,P012,Vegetables,kg,20.114
+2027-01-04,27,P013,Vegetables,kg,18.079
+2027-01-04,27,P014,Vegetables,kg,5.924
+2027-01-04,27,P015,Personal Care,bar,10.597
+2027-01-04,27,P016,Household,pack,7.188
+2027-01-04,27,P017,Personal Care,sachet,25.229
+2027-01-04,27,P018,Personal Care,tube,4.776
+2027-01-04,27,P019,Snacks,pack,18.197
+2027-01-04,27,P020,Snacks,pack,15.782
+2027-01-04,27,P021,Beverages,bottle,12.316
+2027-01-04,27,P022,Beverages,bottle,8.553
+2027-01-04,27,P023,Household,box,3.618
+2027-01-04,27,P024,Cooking Essentials,pack,8.783
+2027-01-05,28,P001,Staples,kg,37.722
+2027-01-05,28,P002,Staples,kg,18.668
+2027-01-05,28,P003,Groceries,kg,12.363
+2027-01-05,28,P004,Groceries,kg,8.697
+2027-01-05,28,P005,Cooking Essentials,litre,16.761
+2027-01-05,28,P006,Cooking Essentials,kg,10.401
+2027-01-05,28,P007,Cooking Essentials,kg,8.711
+2027-01-05,28,P008,Staples,kg,12.436
+2027-01-05,28,P009,Beverages,pack,6.868
+2027-01-05,28,P010,Dairy,pack,3.038
+2027-01-05,28,P011,Dairy,pcs,37.065
+2027-01-05,28,P012,Vegetables,kg,20.111
+2027-01-05,28,P013,Vegetables,kg,18.417
+2027-01-05,28,P014,Vegetables,kg,6.002
+2027-01-05,28,P015,Personal Care,bar,10.548
+2027-01-05,28,P016,Household,pack,7.421
+2027-01-05,28,P017,Personal Care,sachet,23.908
+2027-01-05,28,P018,Personal Care,tube,4.828
+2027-01-05,28,P019,Snacks,pack,18.518
+2027-01-05,28,P020,Snacks,pack,16.224
+2027-01-05,28,P021,Beverages,bottle,12.381
+2027-01-05,28,P022,Beverages,bottle,8.638
+2027-01-05,28,P023,Household,box,3.469
+2027-01-05,28,P024,Cooking Essentials,pack,8.558
+2027-01-06,29,P001,Staples,kg,37.008
+2027-01-06,29,P002,Staples,kg,18.64
+2027-01-06,29,P003,Groceries,kg,12.55
+2027-01-06,29,P004,Groceries,kg,8.657
+2027-01-06,29,P005,Cooking Essentials,litre,17.021
+2027-01-06,29,P006,Cooking Essentials,kg,10.312
+2027-01-06,29,P007,Cooking Essentials,kg,8.92
+2027-01-06,29,P008,Staples,kg,12.569
+2027-01-06,29,P009,Beverages,pack,6.942
+2027-01-06,29,P010,Dairy,pack,3.11
+2027-01-06,29,P011,Dairy,pcs,37.068
+2027-01-06,29,P012,Vegetables,kg,20.575
+2027-01-06,29,P013,Vegetables,kg,18.147
+2027-01-06,29,P014,Vegetables,kg,5.859
+2027-01-06,29,P015,Personal Care,bar,10.651
+2027-01-06,29,P016,Household,pack,7.637
+2027-01-06,29,P017,Personal Care,sachet,24.24
+2027-01-06,29,P018,Personal Care,tube,4.564
+2027-01-06,29,P019,Snacks,pack,18.215
+2027-01-06,29,P020,Snacks,pack,15.97
+2027-01-06,29,P021,Beverages,bottle,12.357
+2027-01-06,29,P022,Beverages,bottle,8.674
+2027-01-06,29,P023,Household,box,3.569
+2027-01-06,29,P024,Cooking Essentials,pack,8.722
+2027-01-07,30,P001,Staples,kg,37.561
+2027-01-07,30,P002,Staples,kg,19.133
+2027-01-07,30,P003,Groceries,kg,12.471
+2027-01-07,30,P004,Groceries,kg,8.679
+2027-01-07,30,P005,Cooking Essentials,litre,17.013
+2027-01-07,30,P006,Cooking Essentials,kg,10.355
+2027-01-07,30,P007,Cooking Essentials,kg,9.024
+2027-01-07,30,P008,Staples,kg,12.333
+2027-01-07,30,P009,Beverages,pack,6.743
+2027-01-07,30,P010,Dairy,pack,3.182
+2027-01-07,30,P011,Dairy,pcs,37.316
+2027-01-07,30,P012,Vegetables,kg,20.394
+2027-01-07,30,P013,Vegetables,kg,18.657
+2027-01-07,30,P014,Vegetables,kg,5.795
+2027-01-07,30,P015,Personal Care,bar,10.625
+2027-01-07,30,P016,Household,pack,7.743
+2027-01-07,30,P017,Personal Care,sachet,22.878
+2027-01-07,30,P018,Personal Care,tube,4.827
+2027-01-07,30,P019,Snacks,pack,17.83
+2027-01-07,30,P020,Snacks,pack,15.953
+2027-01-07,30,P021,Beverages,bottle,12.212
+2027-01-07,30,P022,Beverages,bottle,8.632
+2027-01-07,30,P023,Household,box,3.528
+2027-01-07,30,P024,Cooking Essentials,pack,8.721
