@@ -7,7 +7,13 @@ services:
     region: singapore
     dockerfilePath: ./Dockerfile
     dockerContext: .
-    dockerCommand: /app/scripts/docker-entrypoint.sh uvicorn app.main:app --host 0.0.0.0 --port 10000
+    dockerCommand: >-
+      /bin/sh -c 'if [ ! -s /app/data/database/bizbuddy.db ]; then
+      python -m scripts.ingest_to_database;
+      else python -c "from app.services.database import get_database_summary;
+      s=get_database_summary(); assert all(v > 0 for v in s.values()), s";
+      fi;
+      exec uvicorn app.main:app --host 0.0.0.0 --port 10000'
     healthCheckPath: /health
     autoDeployTrigger: commit
     envVars:
