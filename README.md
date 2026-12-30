@@ -6,6 +6,24 @@ BizBuddy BD is an AI-powered retail business intelligence platform designed to h
 
 It combines business analytics, machine learning, multilingual sentiment analysis and a Groq-powered AI assistant in one application.
 
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-0F766E?style=flat-square) ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+## Project at a glance
+
+BizBuddy BD is an end-to-end AI/ML and backend engineering portfolio project. The system combines data engineering, demand forecasting, inventory intelligence, sentiment analysis, a conversational AI agent and an interactive dashboard.
+
+| Recorded evidence | Result |
+| :--- | :--- |
+| Synthetic sales dataset | **214,368 records** |
+| Demand forecasting WAPE | **19.05% → 14.10%** (seasonal naive vs. Random Forest on the recorded chronological test split) |
+| AI assistant | **11 read-only analytical tools** with persistent conversation memory |
+| Automated tests | **115 passed** in the documented project evaluation |
+
+**Review the implementation:** [Architecture](docs/architecture.md) · [Model evaluation](docs/model-evaluation.md) · [Deployment guide](docs/deployment.md) · [Tests](tests/) · [Data provenance](data/sample/DATA_PROVENANCE.md)
+
+All business metrics and model results are from a synthetic portfolio dataset, not commercial client outcomes or guaranteed real-world performance. The project includes local/Docker deployment instructions; production hardening is still required.
+
 ---
 
 ## Table of Contents
@@ -316,8 +334,8 @@ Docker Compose is the recommended way to run the complete application.
 ### Step 1: Clone the repository
 
 ```bash
-git clone https://github.com/sadihammad219-crypto/bizbuddy-bd.git
-cd bizbuddy-bd
+git clone https://github.com/sadihammad219-crypto/BIZBUDDY-BD.git
+cd BIZBUDDY-BD
 ```
 
 ### Step 2: Configure environment variables
